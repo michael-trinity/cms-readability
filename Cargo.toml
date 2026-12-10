@@ -1,0 +1,14 @@
+[package]
+name = "cms-module-readability"
+description = "Readability checks in the page editor."
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+# The module's tests run inside the site (tests/modules.rs), where the app with every module exists.
+autotests = false
+
+[dependencies]
+cms-kernel.workspace = true
+laravel-rust.workspace = true
+serde.workspace = true

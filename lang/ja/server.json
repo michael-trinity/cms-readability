@@ -1,0 +1,10 @@
+{
+    "messages": {
+        ":count paragraph(s) run past :limit words.": ":count 個の段落が :limit 語を超えています。",
+        ":count sentence(s) run past :limit words.": ":count 個の文が :limit 語を超えています。",
+        "A body of :count words has no subheadings.": ":count 語の本文に小見出しがありません。",
+        "Add a few (## in Markdown) so readers can scan it.": "読者が拾い読みできるよう、小見出し（Markdown の ##）をいくつか加えてください。",
+        "Break them where the subject changes.": "話題が変わるところで分けてください。",
+        "Split them, or move asides into a sentence of their own.": "文を分けるか、補足は別の文にしてください。"
+    }
+}

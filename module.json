@@ -1,0 +1,14 @@
+{
+    "name": "readability",
+    "description": "Readability checks in the page editor: overlong sentences and paragraphs, and long bodies without subheadings.",
+    "version": "1.0.0",
+    "cms": ">=1.4.0, <2.0.0",
+    "bundles": [],
+    "env": {
+        "READABILITY_ENABLED": {
+            "default": "true",
+            "description": "List readability problems in the editor's Checks panel."
+        }
+    },
+    "tables": []
+}
