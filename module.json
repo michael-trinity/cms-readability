@@ -1,8 +1,9 @@
 {
     "name": "readability",
     "description": "Readability checks in the page editor: overlong sentences and paragraphs, and long bodies without subheadings.",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "cms": ">=2.0.0, <3.0.0",
+    "requires": ["pages"],
     "bundles": [],
     "env": {
         "READABILITY_ENABLED": {

@@ -7,7 +7,7 @@
 use laravel::config::{Config, Section};
 
 use cms_kernel::modules::{Extensions, Module};
-use cms_kernel::pages::{Content, PageHooks, Problem};
+use cms_module_pages::hooks::{Content, PageHooks, Problem};
 
 pub static MODULE: Readability = Readability;
 
@@ -64,7 +64,10 @@ impl PageHooks for Readability {
             );
         }
 
-        let long_paragraphs = paragraphs.iter().filter(|text| words(text) > PARAGRAPH_WORDS).count();
+        let long_paragraphs = paragraphs
+            .iter()
+            .filter(|text| words(text) > PARAGRAPH_WORDS)
+            .count();
         if long_paragraphs > 0 {
             problems.push(
                 Problem::warning(

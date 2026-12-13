@@ -1,7 +1,7 @@
 [package]
 name = "cms-module-readability"
 description = "Readability checks in the page editor."
-version = "2.0.0"
+version = "2.0.1"
 edition.workspace = true
 rust-version.workspace = true
 publish = false
@@ -10,5 +10,6 @@ autotests = false
 
 [dependencies]
 cms-kernel.workspace = true
+cms-module-pages = { path = "../pages" }
 laravel-rust.workspace = true
 serde.workspace = true
