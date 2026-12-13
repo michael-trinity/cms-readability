@@ -12,4 +12,6 @@ All three are warnings, so nothing is held back from publishing. Japanese, Chine
 npm run module:add github:michael-trinity/cms-readability
 ```
 
+Version 2 is for CMS 2.0 and later. On CMS 1.x, add version 1: `npm run module:add github:michael-trinity/cms-readability#v1.0.0`.
+
 `READABILITY_ENABLED=false` switches it off.

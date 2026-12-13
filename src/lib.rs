@@ -6,7 +6,8 @@
 
 use laravel::config::{Config, Section};
 
-use cms_kernel::modules::{Content, Module, Problem};
+use cms_kernel::modules::{Extensions, Module};
+use cms_kernel::pages::{Content, PageHooks, Problem};
 
 pub static MODULE: Readability = Readability;
 
@@ -32,6 +33,12 @@ impl Module for Readability {
         config.section::<ReadabilityConfig>().enabled
     }
 
+    fn extend(&'static self, extensions: &mut Extensions) {
+        extensions.add::<dyn PageHooks>(self);
+    }
+}
+
+impl PageHooks for Readability {
     fn content_checks(&self, content: &Content) -> Vec<Problem> {
         let paragraphs: Vec<String> = content
             .select("p, li")
